@@ -1,2 +1,2 @@
-<center>Copyright © xphost</center>
-<center>Article License: CC BY-NC</center>
+Copyright © xphost<br>
+Article License: CC BY-NC
